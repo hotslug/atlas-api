@@ -1,0 +1,13 @@
+steps:
+  - name: deploy
+    image: appleboy/drone-ssh
+    settings:
+      host: 192.168.0.245
+      username: victor
+      key:
+        from_secret: SSH_PRIVATE_KEY
+      script:
+        - cd /mnt/data/docker/atlas
+        - git pull origin main
+        - docker compose down
+        - docker compose up -d --build
