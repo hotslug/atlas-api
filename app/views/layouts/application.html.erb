@@ -17,8 +17,9 @@
   </head>
 
   <body>
-    <div class="cursor" aria-hidden="true"></div>
-    <div class="cursor-ring" aria-hidden="true"></div>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
     <%= yield %>
+    <%= javascript_importmap_tags %>
   </body>
 </html>
