@@ -1,0 +1,58 @@
+<section class="pricing">
+  <div class="pricing-header reveal">
+    <div class="section-eyebrow">Pricing</div>
+    <h2 class="section-title">Simple, transparent pricing.</h2>
+    <p class="section-sub" style="margin:0 auto;">Pay per request. No seat fees. No surprise bills. Scale as you grow.</p>
+  </div>
+  <div class="pricing-grid reveal">
+
+    <%= render "shared/pricing_card",
+      tier: "Starter",
+      price: "0",
+      period: "forever free",
+      description: "For developers exploring the API. No credit card required.",
+      featured: false,
+      cta: "Get started free",
+      features: [
+        { name: "100 searches/month", active: true },
+        { name: "Google and Bing", active: true },
+        { name: "JSON output", active: true },
+        { name: "Community support", active: true },
+        { name: "Custom parameters", active: false },
+        { name: "Batch requests", active: false }
+      ] %>
+
+    <%= render "shared/pricing_card",
+      tier: "Pro",
+      price: "49",
+      period: "per month, billed annually",
+      description: "For teams running production workloads who need reliability and volume.",
+      featured: true,
+      cta: "Start Pro trial",
+      features: [
+        { name: "50,000 searches/month", active: true },
+        { name: "All 100+ sources", active: true },
+        { name: "Custom parameters", active: true },
+        { name: "Priority support", active: true },
+        { name: "Batch requests", active: true },
+        { name: "Webhooks", active: true }
+      ] %>
+
+    <%= render "shared/pricing_card",
+      tier: "Enterprise",
+      price: "Custom",
+      period: "contact us for pricing",
+      description: "For large orgs with custom volume, compliance and dedicated infrastructure needs.",
+      featured: false,
+      cta: "Talk to sales",
+      features: [
+        { name: "Everything in Pro", active: true },
+        { name: "Unlimited searches", active: true },
+        { name: "Dedicated infrastructure", active: true },
+        { name: "SSO / SAML", active: true },
+        { name: "Audit logs", active: true },
+        { name: "Dedicated CSM", active: true }
+      ] %>
+
+  </div>
+</section>

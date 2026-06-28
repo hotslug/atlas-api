@@ -1,0 +1,21 @@
+<div class="pricing-card <%= featured ? 'featured' : '' %>">
+  <% if featured %>
+    <div class="pricing-badge">Most popular</div>
+  <% end %>
+  <div class="pricing-tier"><%= tier %></div>
+  <div class="pricing-price">
+    <% if price == "Custom" %>
+      <span style="font-size:2rem;letter-spacing:-0.02em;">Custom</span>
+    <% else %>
+      <sup>$</sup><%= price %>
+    <% end %>
+  </div>
+  <div class="pricing-period"><%= period %></div>
+  <div class="pricing-desc"><%= description %></div>
+  <ul class="pricing-features">
+    <% features.each do |feature| %>
+      <li class="<%= feature[:active] ? 'active' : '' %>"><%= feature[:name] %></li>
+    <% end %>
+  </ul>
+  <button class="btn-plan <%= featured ? 'featured-btn' : '' %>"><%= cta %></button>
+</div>
