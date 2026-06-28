@@ -1,0 +1,94 @@
+<div class="pg-bottom-row">
+  <div class="pg-mini-panel">
+    <div class="pg-mini-title">Code snippet</div>
+    <div class="pg-snippet-tabs">
+      <button class="pg-tab active" data-playground-snippet data-playground-snippet-value="curl" type="button">curl</button>
+      <button class="pg-tab" data-playground-snippet data-playground-snippet-value="python" type="button">Python</button>
+      <button class="pg-tab" data-playground-snippet data-playground-snippet-value="node" type="button">Node</button>
+      <button class="pg-tab" data-playground-snippet data-playground-snippet-value="ruby" type="button">Ruby</button>
+    </div>
+    <div class="pg-code-block">
+      <div data-playground-target="snippetCurl">
+        <div><span class="t-key">curl</span> <span class="t-str">-X GET</span> <span class="t-dim">\</span></div>
+        <div style="padding-left:1rem"><span class="t-url">"https://api.atlasapi.io/search"</span> <span class="t-dim">\</span></div>
+        <div style="padding-left:1rem"><span class="t-str">-d</span> <span class="t-str">"engine=google"</span> <span class="t-dim">\</span></div>
+        <div style="padding-left:1rem"><span class="t-str">-d</span> <span class="t-str">"q=best+noise+cancelling+headphones"</span> <span class="t-dim">\</span></div>
+        <div style="padding-left:1rem"><span class="t-str">-d</span> <span class="t-str">"api_key=YOUR_API_KEY"</span></div>
+      </div>
+      <div class="pg-hidden" data-playground-target="snippetPython">
+        <div><span class="t-key">import</span> <span class="t-str">requests</span></div>
+        <div>&nbsp;</div>
+        <div><span class="t-str">response</span> = requests.get(<span class="t-url">"https://api.atlasapi.io/search"</span>, params=&#123;</div>
+        <div style="padding-left:1rem"><span class="t-str">"engine"</span>: <span class="t-str">"google"</span>,</div>
+        <div style="padding-left:1rem"><span class="t-str">"q"</span>: <span class="t-str">"best noise cancelling headphones"</span>,</div>
+        <div style="padding-left:1rem"><span class="t-str">"api_key"</span>: <span class="t-str">"YOUR_API_KEY"</span></div>
+        <div>&#125;)</div>
+      </div>
+      <div class="pg-hidden" data-playground-target="snippetNode">
+        <div><span class="t-key">const</span> params = <span class="t-str">new</span> URLSearchParams(&#123;</div>
+        <div style="padding-left:1rem">engine: <span class="t-str">"google"</span>,</div>
+        <div style="padding-left:1rem">q: <span class="t-str">"best noise cancelling headphones"</span>,</div>
+        <div style="padding-left:1rem">api_key: <span class="t-str">"YOUR_API_KEY"</span></div>
+        <div>&#125;)</div>
+        <div><span class="t-key">fetch</span>(<span class="t-url">`https://api.atlasapi.io/search?${params}`</span>)</div>
+      </div>
+      <div class="pg-hidden" data-playground-target="snippetRuby">
+        <div><span class="t-key">uri</span> = URI(<span class="t-url">"https://api.atlasapi.io/search"</span>)</div>
+        <div><span class="t-key">uri</span>.query = URI.encode_www_form(</div>
+        <div style="padding-left:1rem">engine: <span class="t-str">"google"</span>,</div>
+        <div style="padding-left:1rem">q: <span class="t-str">"best noise cancelling headphones"</span>,</div>
+        <div style="padding-left:1rem">api_key: <span class="t-str">"YOUR_API_KEY"</span></div>
+        <div>)</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pg-mini-panel">
+    <div class="pg-mini-section" id="recent-queries">
+      <div class="pg-mini-title">Recent queries</div>
+      <div class="pg-history-item">
+        <span class="pg-history-q">best noise cancelling headphones</span>
+        <span class="pg-history-engine">Google</span>
+      </div>
+      <div class="pg-history-item">
+        <span class="pg-history-q">iphone 16 pro review</span>
+        <span class="pg-history-engine">Google</span>
+      </div>
+      <div class="pg-history-item">
+        <span class="pg-history-q">mechanical keyboard switches</span>
+        <span class="pg-history-engine">Amazon</span>
+      </div>
+      <div class="pg-history-item">
+        <span class="pg-history-q">react vs vue 2025</span>
+        <span class="pg-history-engine">Bing</span>
+      </div>
+    </div>
+
+    <div class="pg-mini-section" id="saved-requests">
+      <div class="pg-mini-title">Saved requests</div>
+      <div class="pg-saved-list">
+        <div class="pg-saved-item">
+          <div>
+            <div class="pg-saved-name">Competitor SERP monitor</div>
+            <div class="pg-saved-meta">Google Search · hourly</div>
+          </div>
+          <button class="pg-chip" type="button">Run</button>
+        </div>
+        <div class="pg-saved-item">
+          <div>
+            <div class="pg-saved-name">Shopping price tracker</div>
+            <div class="pg-saved-meta">Google Shopping · daily</div>
+          </div>
+          <button class="pg-chip" type="button">Run</button>
+        </div>
+        <div class="pg-saved-item">
+          <div>
+            <div class="pg-saved-name">Frontend roles UK</div>
+            <div class="pg-saved-meta">Google Jobs · daily</div>
+          </div>
+          <button class="pg-chip" type="button">Open</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

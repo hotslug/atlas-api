@@ -1,1 +1,19 @@
 @import "tailwindcss";
+@source "../../views/**/*.erb";
+@source "../../helpers/**/*.rb";
+@source "../../javascript/**/*.js";
+
+@theme {
+  --color-atlas-bg: #080a0f;
+  --color-atlas-surface: #0d1017;
+  --color-atlas-surface-2: #131720;
+  --color-atlas-border: #1e2535;
+  --color-atlas-border-bright: #2a3550;
+  --color-atlas-text: #e8edf5;
+  --color-atlas-text-muted: #5a6478;
+  --color-atlas-text-dim: #3a4255;
+  --color-atlas-cyan: #00d4ff;
+  --color-atlas-green: #00ff94;
+  --font-display: "Syne", sans-serif;
+  --font-mono: "Geist Mono", monospace;
+}

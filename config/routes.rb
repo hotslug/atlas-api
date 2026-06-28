@@ -1,4 +1,4 @@
 Rails.application.routes.draw do
   root to: "pages#landing"
-  get "dashboard", to: "pages#dashboard"
+  get "playground", to: "pages#playground"
 end
