@@ -12,12 +12,9 @@ WORKDIR /app
 COPY Gemfile Gemfile.lock ./
 RUN bundle install
 
-COPY package.json ./
-RUN npm install
-
 COPY . .
 
-RUN bundle exec rails assets:precompile RAILS_ENV=production
+RUN bundle exec rails assets:precompile RAILS_ENV=production SECRET_KEY_BASE=placeholder
 
 EXPOSE 3000
 

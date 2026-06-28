@@ -8,3 +8,17 @@ steps:
     when:
       - event: push
         branch: main
+
+  - name: restart
+    image: appleboy/drone-ssh
+    settings:
+      host: 192.168.0.245
+      username: hotslug
+      key:
+        from_secret: SSH_PRIVATE_KEY
+      script:
+        - cd /mnt/data/docker/dev
+        - docker compose up -d --build atlas
+    when:
+      - event: push
+        branch: main
