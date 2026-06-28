@@ -1,8 +1,8 @@
 steps:
   - name: deploy
-    image: ruby:3.4.5-slim
+    image: node:20
     volumes:
-      - /mnt/data/docker/sites/atlas:/deploy
+      - /home/hotslug/docker/sites/atlas:/deploy
     commands:
       - cp -r . /deploy/
     when:
