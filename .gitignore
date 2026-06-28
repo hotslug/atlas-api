@@ -36,3 +36,13 @@
 
 /app/assets/builds/*
 !/app/assets/builds/.keep
+
+# Test coverage
+/coverage
+
+# Local tooling/editor files
+.DS_Store
+.byebug_history
+.ruby-lsp/
+.idea/
+.vscode/
