@@ -12,7 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Geist+Mono:wght@300;400&display=swap" rel="stylesheet">
 
     <%= stylesheet_link_tag :app %>
-    <%= javascript_include_tag "application", defer: true %>
+    <%= javascript_importmap_tags %>
     <%= yield :head %>
   </head>
 
